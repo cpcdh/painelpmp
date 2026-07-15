@@ -4281,6 +4281,1028 @@ IMPRESSÃO
         box-shadow: none !important;
     }
 }
+</style><style id="css-paineis-estaveis-12d">
+/* ==========================================================
+   CÉLULA 12D — PAINÉIS ESTÁVEIS
+   ========================================================== */
+
+
+/*
+Não utilizar animações ou transições nos números fixos.
+Isso evita a percepção de troca ou tremor.
+*/
+
+.coluna-cards *,
+.painel-municipio-preview *,
+.painel-produtividade * {
+    animation-duration: 0s !important;
+}
+
+
+/*
+BLOCOS REPETIDOS DO CARD MUNICIPAL
+*/
+
+.resumo-municipal-oculto-12d {
+    display: none !important;
+}
+
+
+/*
+CARD MUNICIPAL SOMENTE COM ESTRUTURA
+*/
+
+.painel-municipio-preview.municipio-apenas-estrutura-12d {
+    height: auto !important;
+
+    min-height: 0 !important;
+}
+
+
+.painel-municipio-preview.municipio-apenas-estrutura-12d
+.grade-resumo-municipio,
+
+.painel-municipio-preview.municipio-apenas-estrutura-12d
+.grade-indicadores-municipio,
+
+.painel-municipio-preview.municipio-apenas-estrutura-12d
+.resumo-quantitativo-municipio {
+
+    display: none !important;
+}
+
+
+/*
+PAINEL INFERIOR
+*/
+
+.painel-produtividade.produtividade-municipal-12d {
+    display: block !important;
+
+    min-height: 0 !important;
+
+    padding: 0 !important;
+
+    opacity: 1 !important;
+    visibility: visible !important;
+
+    overflow: hidden !important;
+
+    background:
+        linear-gradient(
+            145deg,
+            #FFFFFF 0%,
+            #F8FAFD 58%,
+            #EEF3F9 100%
+        ) !important;
+
+    border:
+        1px solid
+        #DCE4EF !important;
+
+    border-radius:
+        16px !important;
+
+    box-shadow:
+        0 7px 20px
+        rgba(
+            8,
+            31,
+            77,
+            0.07
+        ) !important;
+
+    contain:
+        layout
+        paint;
+}
+
+
+/*
+CABEÇALHO MUNICIPAL
+*/
+
+.cabecalho-produtividade-municipal-12d {
+    display: flex;
+
+    align-items: flex-start;
+    justify-content: space-between;
+
+    gap: 10px;
+
+    padding:
+        14px 15px 12px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #081F4D 0%,
+            #163869 100%
+        );
+
+    border-bottom:
+        3px solid
+        #E88CBD;
+}
+
+
+.bloco-titulo-produtividade-12d {
+    min-width: 0;
+}
+
+
+.sobretitulo-produtividade-12d {
+    margin-bottom: 4px;
+
+    color: #F3B8D6;
+
+    font-size: 8px;
+
+    font-weight: 800;
+
+    line-height: 1.1;
+
+    letter-spacing: 0.085em;
+
+    text-transform: uppercase;
+}
+
+
+.nome-municipio-produtividade-12d {
+    color: #FFFFFF;
+
+    font-size: 16px;
+
+    font-weight: 850;
+
+    line-height: 1.15;
+
+    overflow-wrap: anywhere;
+}
+
+
+.periodo-produtividade-12d {
+    flex: 0 0 auto;
+
+    padding:
+        5px 8px;
+
+    color: #081F4D;
+
+    background: #FFFFFF;
+
+    border:
+        1px solid
+        rgba(
+            232,
+            140,
+            189,
+            0.55
+        );
+
+    border-radius: 7px;
+
+    font-size: 8px;
+
+    font-weight: 800;
+
+    line-height: 1.1;
+
+    text-align: center;
+
+    white-space: nowrap;
+}
+
+
+/*
+GRADE
+*/
+
+.grade-produtividade-municipal-12d {
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            2,
+            minmax(0, 1fr)
+        );
+
+    gap: 8px;
+
+    padding: 12px;
+}
+
+
+/*
+INDICADORES MUNICIPAIS
+*/
+
+.card-produtividade-municipal-12d {
+    position: relative;
+
+    min-width: 0;
+
+    min-height: 82px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 5px;
+
+    padding:
+        10px 7px;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            145deg,
+            #FFFFFF 0%,
+            #F7F9FC 100%
+        );
+
+    border:
+        1px solid
+        #DCE4EF;
+
+    border-radius:
+        12px;
+
+    box-shadow:
+        0 4px 13px
+        rgba(
+            8,
+            31,
+            77,
+            0.06
+        );
+
+    overflow: hidden;
+}
+
+
+.card-produtividade-municipal-12d::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+
+    left: 22%;
+    right: 22%;
+
+    height: 2px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            #E88CBD,
+            transparent
+        );
+}
+
+
+.valor-produtividade-municipal-12d {
+    color: #081F4D;
+
+    font-size: 21px;
+
+    font-weight: 900;
+
+    line-height: 1;
+}
+
+
+.rotulo-produtividade-municipal-12d {
+    color: #5B6D84;
+
+    font-size: 7.7px;
+
+    font-weight: 800;
+
+    line-height: 1.2;
+
+    letter-spacing: 0.02em;
+
+    text-transform: uppercase;
+}
+
+
+.card-produtividade-municipal-12d:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+}
+
+
+/*
+RODAPÉ
+*/
+
+.rodape-produtividade-municipal-12d {
+    padding:
+        8px 11px 10px;
+
+    color: #68798F;
+
+    background:
+        rgba(
+            241,
+            245,
+            250,
+            0.90
+        );
+
+    border-top:
+        1px solid
+        #DEE6F0;
+
+    font-size: 7.5px;
+
+    font-weight: 600;
+
+    line-height: 1.35;
+
+    text-align: center;
+}
+
+
+/*
+PAINEL VAZIO
+*/
+
+.produtividade-municipal-vazia-12d {
+    min-height: 175px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 9px;
+
+    padding:
+        22px 18px;
+
+    text-align: center;
+}
+
+
+.icone-produtividade-vazia-12d {
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    color: #FFFFFF;
+
+    background:
+        linear-gradient(
+            145deg,
+            #E88CBD 0%,
+            #C94C91 100%
+        );
+
+    border:
+        4px solid
+        #FFFFFF;
+
+    border-radius: 14px;
+
+    box-shadow:
+        0 7px 16px
+        rgba(
+            8,
+            31,
+            77,
+            0.16
+        );
+
+    font-size: 22px;
+
+    font-weight: 900;
+}
+
+
+.titulo-produtividade-vazia-12d {
+    color: #081F4D;
+
+    font-size: 13px;
+
+    font-weight: 850;
+
+    line-height: 1.2;
+}
+
+
+.texto-produtividade-vazia-12d {
+    max-width: 245px;
+
+    color: #66778E;
+
+    font-size: 9px;
+
+    font-weight: 600;
+
+    line-height: 1.45;
+}
+
+
+/*
+SEM REGISTROS
+*/
+
+.sem-registros-municipais-12d {
+    grid-column: 1 / -1;
+
+    padding:
+        21px 14px;
+
+    color: #596C84;
+
+    background: #FFFFFF;
+
+    border:
+        1px dashed
+        #C7D3E1;
+
+    border-radius: 12px;
+
+    font-size: 9.5px;
+
+    font-weight: 700;
+
+    line-height: 1.45;
+
+    text-align: center;
+}
+
+
+/*
+RESPONSIVIDADE
+*/
+
+@media (max-width: 1080px) {
+
+    .grade-produtividade-municipal-12d {
+        grid-template-columns:
+            repeat(
+                4,
+                minmax(0, 1fr)
+            );
+    }
+
+    .card-produtividade-municipal-12d:last-child:nth-child(odd) {
+        grid-column: auto;
+    }
+}
+
+
+@media (max-width: 780px) {
+
+    .grade-produtividade-municipal-12d {
+        grid-template-columns:
+            repeat(
+                2,
+                minmax(0, 1fr)
+            );
+    }
+
+    .card-produtividade-municipal-12d:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
+    }
+}
+
+
+@media (max-width: 420px) {
+
+    .cabecalho-produtividade-municipal-12d {
+        flex-direction: column;
+
+        align-items: stretch;
+    }
+
+    .periodo-produtividade-12d {
+        align-self: flex-start;
+    }
+
+    .grade-produtividade-municipal-12d {
+        grid-template-columns: 1fr;
+    }
+
+    .card-produtividade-municipal-12d:last-child:nth-child(odd) {
+        grid-column: auto;
+    }
+}
+</style><style id="css-interacao-municipal-12f">
+/* ==========================================================
+   CÉLULA 12F — HOVER, SELEÇÃO E PAINEL ZERADO
+   ========================================================== */
+
+
+/*
+TODOS OS MUNICÍPIOS
+
+Mantém a cor original de cada Comando Regional.
+*/
+
+#mapa-integrado
+path.municipio-base-12f {
+    fill-opacity: 0.94 !important;
+
+    stroke: #FFFFFF !important;
+    stroke-opacity: 1 !important;
+    stroke-width: 1.2px !important;
+
+    opacity: 1 !important;
+
+    filter: none !important;
+
+    transition:
+        fill 110ms ease,
+        fill-opacity 110ms ease,
+        stroke 110ms ease,
+        stroke-width 110ms ease,
+        filter 110ms ease !important;
+}
+
+
+/*
+MUNICÍPIO SOB O MOUSE
+
+O preenchimento original é preservado.
+O destaque ocorre pelo contorno e pela saturação.
+*/
+
+#mapa-integrado
+path.municipio-hover-12f:not(
+    .municipio-selecionado-12f
+) {
+    fill-opacity: 0.99 !important;
+
+    stroke: #E88CBD !important;
+    stroke-opacity: 1 !important;
+    stroke-width: 2.4px !important;
+
+    opacity: 1 !important;
+
+    filter:
+        saturate(1.12)
+        brightness(1.02)
+        drop-shadow(
+            0 2px 2px
+            rgba(
+                8,
+                31,
+                77,
+                0.18
+            )
+        ) !important;
+}
+
+
+/*
+MUNICÍPIO SELECIONADO
+
+Somente o selecionado recebe preenchimento rosa forte.
+*/
+
+#mapa-integrado
+path.municipio-selecionado-12f {
+    fill: #C94C91 !important;
+    fill-opacity: 0.99 !important;
+
+    stroke: #7D285E !important;
+    stroke-opacity: 1 !important;
+    stroke-width: 3px !important;
+
+    opacity: 1 !important;
+
+    filter:
+        saturate(1.12)
+        drop-shadow(
+            0 3px 3px
+            rgba(
+                8,
+                31,
+                77,
+                0.24
+            )
+        ) !important;
+}
+
+
+/*
+GARANTIA DE NITIDEZ DO MAPA
+*/
+
+#mapa-integrado
+.leaflet-overlay-pane,
+
+#mapa-integrado
+.leaflet-overlay-pane svg {
+    opacity: 1 !important;
+}
+
+
+/*
+CONTORNO ESTADUAL
+*/
+
+#mapa-integrado
+.limite-estado,
+
+#mapa-integrado
+path[class*="limite-estado"] {
+    stroke: #DF438D !important;
+    stroke-width: 2.25px !important;
+    stroke-opacity: 1 !important;
+}
+
+
+/*
+PAINEL MUNICIPAL ZERADO
+*/
+
+.painel-produtividade.produtividade-municipal-12f {
+    display: block !important;
+
+    padding: 0 !important;
+
+    min-height: 0 !important;
+
+    opacity: 1 !important;
+    visibility: visible !important;
+
+    overflow: hidden !important;
+
+    background:
+        linear-gradient(
+            145deg,
+            #FFFFFF 0%,
+            #F8FAFD 58%,
+            #EEF3F9 100%
+        ) !important;
+
+    border: 1px solid #DCE4EF !important;
+    border-radius: 16px !important;
+
+    box-shadow:
+        0 7px 20px
+        rgba(
+            8,
+            31,
+            77,
+            0.07
+        ) !important;
+}
+
+
+/*
+CABEÇALHO
+*/
+
+.cabecalho-produtividade-municipal-12f {
+    display: flex;
+
+    align-items: flex-start;
+    justify-content: space-between;
+
+    gap: 10px;
+
+    padding: 14px 15px 12px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #081F4D 0%,
+            #163869 100%
+        );
+
+    border-bottom: 3px solid #E88CBD;
+}
+
+
+.bloco-titulo-produtividade-12f {
+    min-width: 0;
+}
+
+
+.sobretitulo-produtividade-12f {
+    margin-bottom: 4px;
+
+    color: #F3B8D6;
+
+    font-size: 8px;
+    font-weight: 800;
+
+    line-height: 1.1;
+
+    letter-spacing: 0.085em;
+
+    text-transform: uppercase;
+}
+
+
+.nome-municipio-produtividade-12f {
+    color: #FFFFFF;
+
+    font-size: 16px;
+    font-weight: 850;
+
+    line-height: 1.15;
+
+    overflow-wrap: anywhere;
+}
+
+
+.nome-municipio-produtividade-12f.sem-municipio-12f {
+    color: rgba(255, 255, 255, 0.76);
+
+    font-size: 13px;
+}
+
+
+.periodo-produtividade-12f {
+    flex: 0 0 auto;
+
+    padding: 5px 8px;
+
+    color: #081F4D;
+
+    background: #FFFFFF;
+
+    border:
+        1px solid
+        rgba(
+            232,
+            140,
+            189,
+            0.55
+        );
+
+    border-radius: 7px;
+
+    font-size: 8px;
+    font-weight: 800;
+
+    line-height: 1.1;
+
+    text-align: center;
+    white-space: nowrap;
+}
+
+
+/*
+GRADE
+*/
+
+.grade-produtividade-municipal-12f {
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            2,
+            minmax(0, 1fr)
+        );
+
+    gap: 8px;
+
+    padding: 12px;
+}
+
+
+/*
+CARDS
+*/
+
+.card-produtividade-municipal-12f {
+    position: relative;
+
+    min-width: 0;
+    min-height: 82px;
+
+    display: flex;
+
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 5px;
+
+    padding: 10px 7px;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            145deg,
+            #FFFFFF 0%,
+            #F7F9FC 100%
+        );
+
+    border: 1px solid #DCE4EF;
+    border-radius: 12px;
+
+    box-shadow:
+        0 4px 13px
+        rgba(
+            8,
+            31,
+            77,
+            0.06
+        );
+
+    overflow: hidden;
+}
+
+
+.card-produtividade-municipal-12f::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 22%;
+    right: 22%;
+
+    height: 2px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            #E88CBD,
+            transparent
+        );
+}
+
+
+.valor-produtividade-municipal-12f {
+    color: #081F4D;
+
+    font-size: 21px;
+    font-weight: 900;
+
+    line-height: 1;
+}
+
+
+.rotulo-produtividade-municipal-12f {
+    color: #5B6D84;
+
+    font-size: 7.7px;
+    font-weight: 800;
+
+    line-height: 1.2;
+
+    letter-spacing: 0.02em;
+
+    text-transform: uppercase;
+}
+
+
+.card-produtividade-municipal-12f:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+}
+
+
+/*
+RODAPÉ
+*/
+
+.rodape-produtividade-municipal-12f {
+    padding: 8px 11px 10px;
+
+    color: #68798F;
+
+    background:
+        rgba(
+            241,
+            245,
+            250,
+            0.90
+        );
+
+    border-top: 1px solid #DEE6F0;
+
+    font-size: 7.5px;
+    font-weight: 600;
+
+    line-height: 1.35;
+
+    text-align: center;
+}
+
+
+/*
+ESTADO ZERADO
+*/
+
+.painel-produtividade-zerado-12f
+.valor-produtividade-municipal-12f {
+    color: #8B98A9 !important;
+}
+
+
+.painel-produtividade-zerado-12f
+.card-produtividade-municipal-12f {
+    background:
+        linear-gradient(
+            145deg,
+            #FCFDFE 0%,
+            #F4F7FA 100%
+        );
+}
+
+
+/*
+BLOCOS REPETIDOS DO CARD TERRITORIAL
+*/
+
+.resumo-municipal-oculto-12d,
+.resumo-municipal-oculto-12f {
+    display: none !important;
+}
+
+
+.painel-municipio-preview.municipio-apenas-estrutura-12f
+.grade-resumo-municipio,
+
+.painel-municipio-preview.municipio-apenas-estrutura-12f
+.grade-indicadores-municipio,
+
+.painel-municipio-preview.municipio-apenas-estrutura-12f
+.resumo-quantitativo-municipio {
+    display: none !important;
+}
+
+
+/*
+RESPONSIVIDADE
+*/
+
+@media (max-width: 1080px) {
+
+    .grade-produtividade-municipal-12f {
+        grid-template-columns:
+            repeat(
+                4,
+                minmax(0, 1fr)
+            );
+    }
+
+    .card-produtividade-municipal-12f:last-child:nth-child(odd) {
+        grid-column: auto;
+    }
+}
+
+
+@media (max-width: 780px) {
+
+    .grade-produtividade-municipal-12f {
+        grid-template-columns:
+            repeat(
+                2,
+                minmax(0, 1fr)
+            );
+    }
+
+    .card-produtividade-municipal-12f:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
+    }
+}
+
+
+@media (max-width: 420px) {
+
+    .cabecalho-produtividade-municipal-12f {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .periodo-produtividade-12f {
+        align-self: flex-start;
+    }
+
+    .grade-produtividade-municipal-12f {
+        grid-template-columns: 1fr;
+    }
+
+    .card-produtividade-municipal-12f:last-child:nth-child(odd) {
+        grid-column: auto;
+    }
+}
 </style></head>
 <body>
 <main class="painel-geral">
@@ -4656,7 +5678,7 @@ IMPRESSÃO
 </section>
 <!-- COLUNA LATERAL -->
 <aside class="coluna-lateral">
-<section class="painel-municipio-preview" id="painel-municipio">
+<section class="painel-municipio-preview municipio-apenas-estrutura-12d" id="painel-municipio">
 <div class="titulo-bloco">
                         Município selecionado
                     </div>
@@ -4672,211 +5694,19 @@ IMPRESSÃO
 
                     </div>
 </section>
-<section class="painel-produtividade">
-<div class="titulo-produtividade">
-                        Produtividade estadual
-                    </div>
-<div class="grade-produtividade">
-<article class="indicador-produtividade">
-<div class="icone-produtividade">
-<svg aria-hidden="true" viewbox="0 0 64 64">
-<defs>
-<lineargradient id="grad-visitas-rosa" x1="0" x2="1" y1="0" y2="1">
-<stop offset="0%" stop-color="#F8CAE2"></stop>
-<stop offset="50%" stop-color="#E88CBD"></stop>
-<stop offset="100%" stop-color="#C94C91"></stop>
-</lineargradient>
-<lineargradient id="grad-visitas-azul" x1="0" x2="1" y1="0" y2="1">
-<stop offset="0%" stop-color="#456CA4"></stop>
-<stop offset="55%" stop-color="#173F77"></stop>
-<stop offset="100%" stop-color="#081F4D"></stop>
-</lineargradient>
-</defs>
-<path d="M7 29 32 8l25 21" fill="none" stroke="url(#grad-visitas-azul)" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"></path>
-<rect fill="url(#grad-visitas-rosa)" height="30" rx="5" width="38" x="13" y="27"></rect>
-<rect fill="#FFFFFF" height="19" rx="3" width="12" x="26" y="38"></rect>
-<path d="M32 34c-5-3-9-7-9-12 0-4 3-7 7-7 2 0 4 1 5 3 1-2 3-3 5-3 4 0 7 3 7 7 0 5-4 9-10 12Z" fill="#FFFFFF" opacity="0.83"></path>
-</svg>
-</div>
-<div class="valor-indicador">
-                17.649
-            </div>
-<div class="nome-indicador">
-                Visitas solidárias
-            </div>
-</article>
-<article class="indicador-produtividade">
-<div class="icone-produtividade">
-<svg aria-hidden="true" viewbox="0 0 64 64">
-<defs>
-<lineargradient id="grad-autores-azul" x1="0" x2="1" y1="0" y2="1">
-<stop offset="0%" stop-color="#4A72A9"></stop>
-<stop offset="55%" stop-color="#183F78"></stop>
-<stop offset="100%" stop-color="#081F4D"></stop>
-</lineargradient>
-<lineargradient id="grad-autores-rosa" x1="0" x2="1" y1="0" y2="1">
-<stop offset="0%" stop-color="#F8CBE2"></stop>
-<stop offset="55%" stop-color="#E88CBD"></stop>
-<stop offset="100%" stop-color="#C94C91"></stop>
-</lineargradient>
-</defs>
-<circle cx="25" cy="20" fill="url(#grad-autores-azul)" r="12"></circle>
-<path d="M7 56c1-18 8-27 18-27s17 9 18 27H7Z" fill="url(#grad-autores-azul)"></path>
-<circle cx="45" cy="42" fill="url(#grad-autores-rosa)" r="14"></circle>
-<path d="m38 42 5 5 9-11" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"></path>
-</svg>
-</div>
-<div class="valor-indicador">
-                3.097
-            </div>
-<div class="nome-indicador">
-                Autores visitados
-            </div>
-</article>
-<article class="indicador-produtividade">
-<div class="icone-produtividade">
-<svg aria-hidden="true" viewbox="0 0 64 64">
-<defs>
-<lineargradient id="grad-mpu-rosa" x1="0" x2="1" y1="0" y2="1">
-<stop offset="0%" stop-color="#F8CBE2"></stop>
-<stop offset="50%" stop-color="#E88CBD"></stop>
-<stop offset="100%" stop-color="#C94C91"></stop>
-</lineargradient>
-<lineargradient id="grad-mpu-azul" x1="0" x2="1" y1="0" y2="1">
-<stop offset="0%" stop-color="#466EA5"></stop>
-<stop offset="55%" stop-color="#173E77"></stop>
-<stop offset="100%" stop-color="#081F4D"></stop>
-</lineargradient>
-</defs>
-<rect fill="url(#grad-mpu-rosa)" height="52" rx="7" width="38" x="13" y="6"></rect>
-<rect fill="#FFFFFF" height="34" rx="4" width="24" x="20" y="15"></rect>
-<rect fill="url(#grad-mpu-azul)" height="4" rx="2" width="16" x="24" y="21"></rect>
-<rect fill="url(#grad-mpu-azul)" height="4" opacity="0.82" rx="2" width="16" x="24" y="30"></rect>
-<rect fill="url(#grad-mpu-azul)" height="4" opacity="0.66" rx="2" width="10" x="24" y="39"></rect>
-<circle cx="46" cy="47" fill="url(#grad-mpu-azul)" r="11"></circle>
-<path d="m41 47 4 4 7-9" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"></path>
-</svg>
-</div>
-<div class="valor-indicador">
-                12.947
-            </div>
-<div class="nome-indicador">
-                MPU recebidas
-            </div>
-</article>
-<article class="indicador-produtividade">
-<div class="icone-produtividade">
-<svg aria-hidden="true" viewbox="0 0 64 64">
-<defs>
-<lineargradient id="grad-alerta-rosa" x1="0" x2="1" y1="0" y2="1">
-<stop offset="0%" stop-color="#F9CDE4"></stop>
-<stop offset="50%" stop-color="#E88CBD"></stop>
-<stop offset="100%" stop-color="#C94C91"></stop>
-</lineargradient>
-<lineargradient id="grad-alerta-azul" x1="0" x2="1" y1="0" y2="1">
-<stop offset="0%" stop-color="#456CA3"></stop>
-<stop offset="55%" stop-color="#173E76"></stop>
-<stop offset="100%" stop-color="#081F4D"></stop>
-</lineargradient>
-</defs>
-<path d="M32 6 59 55H5L32 6Z" fill="url(#grad-alerta-rosa)"></path>
-<path d="M32 17 50 50H14l18-33Z" fill="url(#grad-alerta-azul)"></path>
-<rect fill="#FFFFFF" height="14" rx="4" width="8" x="28" y="27"></rect>
-<circle cx="32" cy="46" fill="#FFFFFF" r="4"></circle>
-</svg>
-</div>
-<div class="valor-indicador">
-                1.452
-            </div>
-<div class="nome-indicador">
-                Descumprimentos
-            </div>
-</article>
-<article class="indicador-produtividade">
-<div class="icone-produtividade">
-<svg aria-hidden="true" viewbox="0 0 64 64">
-<defs>
-<lineargradient id="grad-prisoes-azul" x1="0" x2="1" y1="0" y2="1">
-<stop offset="0%" stop-color="#4A72A9"></stop>
-<stop offset="55%" stop-color="#173E77"></stop>
-<stop offset="100%" stop-color="#081F4D"></stop>
-</lineargradient>
-<lineargradient id="grad-prisoes-rosa" x1="0" x2="1" y1="0" y2="1">
-<stop offset="0%" stop-color="#F8CAE2"></stop>
-<stop offset="50%" stop-color="#E88CBD"></stop>
-<stop offset="100%" stop-color="#C94C91"></stop>
-</lineargradient>
-</defs>
-<circle cx="19" cy="31" fill="none" r="14" stroke="url(#grad-prisoes-azul)" stroke-width="8"></circle>
-<circle cx="45" cy="31" fill="none" r="14" stroke="url(#grad-prisoes-rosa)" stroke-width="8"></circle>
-<rect fill="#081F4D" height="8" rx="4" width="10" x="27" y="27"></rect>
-<rect fill="url(#grad-prisoes-azul)" height="14" rx="4" width="9" x="9" y="8"></rect>
-<rect fill="url(#grad-prisoes-rosa)" height="14" rx="4" width="9" x="46" y="8"></rect>
-<path d="M15 14 9 7M49 14l6-7" stroke="#081F4D" stroke-linecap="round" stroke-width="4"></path>
-</svg>
-</div>
-<div class="valor-indicador">
-                429
-            </div>
-<div class="nome-indicador">
-                Prisões
-            </div>
-</article>
-<article class="indicador-produtividade">
-<div class="icone-produtividade">
-<svg aria-hidden="true" viewbox="0 0 64 64">
-<defs>
-<lineargradient id="grad-enc-azul" x1="0" x2="1" y1="0" y2="1">
-<stop offset="0%" stop-color="#486FA6"></stop>
-<stop offset="55%" stop-color="#173F78"></stop>
-<stop offset="100%" stop-color="#081F4D"></stop>
-</lineargradient>
-<lineargradient id="grad-enc-rosa" x1="0" x2="1" y1="0" y2="1">
-<stop offset="0%" stop-color="#F8CBE2"></stop>
-<stop offset="50%" stop-color="#E88CBD"></stop>
-<stop offset="100%" stop-color="#C94C91"></stop>
-</lineargradient>
-</defs>
-<rect fill="url(#grad-enc-rosa)" height="32" rx="8" width="31" x="7" y="16"></rect>
-<path d="M25 25h18V14l15 18-15 18V39H25V25Z" fill="url(#grad-enc-azul)"></path>
-<path d="M13 23h12" opacity="0.55" stroke="#FFFFFF" stroke-linecap="round" stroke-width="3"></path>
-</svg>
-</div>
-<div class="valor-indicador">
-                2.708
-            </div>
-<div class="nome-indicador">
-                Encaminhamentos
-            </div>
-</article>
-<article class="indicador-produtividade indicador-largo">
-<div class="icone-produtividade">
-<svg aria-hidden="true" viewbox="0 0 64 64">
-<defs>
-<lineargradient id="grad-prev-azul" x1="0" x2="1" y1="0" y2="1">
-<stop offset="0%" stop-color="#4A72A9"></stop>
-<stop offset="55%" stop-color="#173F78"></stop>
-<stop offset="100%" stop-color="#081F4D"></stop>
-</lineargradient>
-<lineargradient id="grad-prev-rosa" x1="0" x2="1" y1="0" y2="1">
-<stop offset="0%" stop-color="#F8CBE2"></stop>
-<stop offset="50%" stop-color="#E88CBD"></stop>
-<stop offset="100%" stop-color="#C94C91"></stop>
-</lineargradient>
-</defs>
-<path d="M32 5 54 13v18c0 14-8 24-22 29C18 55 10 45 10 31V13l22-8Z" fill="url(#grad-prev-azul)"></path>
-<path d="M32 14 46 19v12c0 9-5 16-14 20-9-4-14-11-14-20V19l14-5Z" fill="url(#grad-prev-rosa)"></path>
-<rect fill="#FFFFFF" height="21" rx="3" width="8" x="28" y="22"></rect>
-<rect fill="#FFFFFF" height="8" rx="3" width="20" x="22" y="28"></rect>
-</svg>
-</div>
-<div class="valor-indicador">
-                5.858
-            </div>
-<div class="nome-indicador">
-                Atividades preventivas
-            </div>
-</article>
+<section class="painel-produtividade produtividade-municipal-12d">
+<div class="produtividade-municipal-vazia-12d">
+<div class="icone-produtividade-vazia-12d">
+        ⌖
+    </div>
+<div class="titulo-produtividade-vazia-12d">
+        Produtividade municipal
+    </div>
+<div class="texto-produtividade-vazia-12d">
+        Selecione um município no mapa ou utilize o campo
+        de pesquisa para visualizar seus indicadores
+        individuais de produtividade.
+    </div>
 </div>
 </section>
 </aside>
@@ -11423,6 +12253,3382 @@ setTimeout(
 
                 },
                 150
+            );
+        }
+    );
+
+})();
+</script><script id="js-interacao-municipal-12f">
+(function () {
+
+    "use strict";
+
+
+    /*
+    VALIDAR MAPA
+    */
+
+    if (
+        typeof mapa === "undefined"
+        ||
+        typeof L === "undefined"
+    ) {
+
+        console.error(
+            "O mapa Leaflet não foi localizado."
+        );
+
+        return;
+    }
+
+
+    const elementoMapa12F =
+        document.getElementById(
+            "mapa-integrado"
+        );
+
+
+    const painelProdutividade12F =
+        document.querySelector(
+            ".painel-produtividade"
+        );
+
+
+    const painelMunicipio12F =
+        document.querySelector(
+            ".painel-municipio-preview"
+        );
+
+
+    const colunaCards12F =
+        document.querySelector(
+            ".coluna-cards"
+        );
+
+
+    const campoAno12F =
+        document.getElementById(
+            "filtro-ano"
+        );
+
+
+    const campoMes12F =
+        document.getElementById(
+            "filtro-mes"
+        );
+
+
+    const campoMunicipio12F =
+        document.getElementById(
+            "filtro-municipio"
+        );
+
+
+    const botaoLimpar12F =
+        document.getElementById(
+            "botao-limpar-filtros"
+        );
+
+
+    if (
+        !elementoMapa12F
+        ||
+        !painelProdutividade12F
+    ) {
+
+        console.error(
+            "Os elementos principais do painel não foram localizados."
+        );
+
+        return;
+    }
+
+
+    /*
+    ESTADO DA INTERAÇÃO
+    */
+
+    const estado12F = {
+
+        codigoSelecionado:
+            "",
+
+        nomeSelecionado:
+            "",
+
+        codigoHover:
+            "",
+
+        nomeHover:
+            "",
+
+        ignorarProximoCliqueMapa:
+            false,
+
+        restaurandoCards:
+            false
+    };
+
+
+    /*
+    PRESERVAR BASES LOCAIS
+    */
+
+    if (
+        typeof dadosMunicipais !== "undefined"
+        &&
+        !Array.isArray(
+            window.__dadosMunicipaisLocais12F
+        )
+    ) {
+
+        window.__dadosMunicipaisLocais12F =
+            Array.isArray(
+                dadosMunicipais
+            )
+            ? dadosMunicipais.map(
+                function (registro) {
+
+                    return Object.assign(
+                        {},
+                        registro
+                    );
+                }
+            )
+            : [];
+    }
+
+
+    if (
+        typeof dadosEstado !== "undefined"
+        &&
+        !Array.isArray(
+            window.__dadosEstadoLocais12F
+        )
+    ) {
+
+        window.__dadosEstadoLocais12F =
+            Array.isArray(
+                dadosEstado
+            )
+            ? dadosEstado.map(
+                function (registro) {
+
+                    return Object.assign(
+                        {},
+                        registro
+                    );
+                }
+            )
+            : [];
+    }
+
+
+    /*
+    NORMALIZAÇÕES
+    */
+
+    function normalizarTexto12F(
+        valor
+    ) {
+
+        return String(
+            valor ?? ""
+        )
+        .normalize(
+            "NFD"
+        )
+        .replace(
+            /[\u0300-\u036f]/g,
+            ""
+        )
+        .replace(
+            /[^A-Za-z0-9]+/g,
+            " "
+        )
+        .trim()
+        .toUpperCase();
+    }
+
+
+    function normalizarCodigo12F(
+        valor
+    ) {
+
+        const numeros =
+            String(
+                valor ?? ""
+            )
+            .replace(
+                /\.0$/,
+                ""
+            )
+            .replace(
+                /\D/g,
+                ""
+            );
+
+
+        return numeros
+            ? numeros.padStart(
+                7,
+                "0"
+            )
+            : "";
+    }
+
+
+    function converterNumero12F(
+        valor
+    ) {
+
+        if (
+            valor === null
+            ||
+            valor === undefined
+            ||
+            valor === ""
+        ) {
+
+            return 0;
+        }
+
+
+        if (
+            typeof valor === "number"
+        ) {
+
+            return Number.isFinite(
+                valor
+            )
+                ? valor
+                : 0;
+        }
+
+
+        let texto =
+            String(
+                valor
+            )
+            .trim()
+            .replace(
+                /\s/g,
+                ""
+            );
+
+
+        if (
+            texto.includes(",")
+        ) {
+
+            texto =
+                texto
+                .replace(
+                    /\./g,
+                    ""
+                )
+                .replace(
+                    ",",
+                    "."
+                );
+        }
+
+
+        const numero =
+            Number(
+                texto
+            );
+
+
+        return Number.isFinite(
+            numero
+        )
+            ? numero
+            : 0;
+    }
+
+
+    function formatarNumero12F(
+        valor
+    ) {
+
+        return Math.round(
+            converterNumero12F(
+                valor
+            )
+        ).toLocaleString(
+            "pt-BR"
+        );
+    }
+
+
+    function escaparHTML12F(
+        valor
+    ) {
+
+        return String(
+            valor ?? ""
+        )
+        .replace(
+            /&/g,
+            "&amp;"
+        )
+        .replace(
+            /</g,
+            "&lt;"
+        )
+        .replace(
+            />/g,
+            "&gt;"
+        )
+        .replace(
+            /"/g,
+            "&quot;"
+        )
+        .replace(
+            /'/g,
+            "&#039;"
+        );
+    }
+
+
+    /*
+    ANO E MÊS
+    */
+
+    const nomesMeses12F = {
+
+        1: "Janeiro",
+        2: "Fevereiro",
+        3: "Março",
+        4: "Abril",
+        5: "Maio",
+        6: "Junho",
+        7: "Julho",
+        8: "Agosto",
+        9: "Setembro",
+        10: "Outubro",
+        11: "Novembro",
+        12: "Dezembro"
+
+    };
+
+
+    const mesesPorTexto12F = {
+
+        JANEIRO: 1,
+        FEVEREIRO: 2,
+        MARCO: 3,
+        ABRIL: 4,
+        MAIO: 5,
+        JUNHO: 6,
+        JULHO: 7,
+        AGOSTO: 8,
+        SETEMBRO: 9,
+        OUTUBRO: 10,
+        NOVEMBRO: 11,
+        DEZEMBRO: 12
+
+    };
+
+
+    function obterAno12F() {
+
+        const ano =
+            Number(
+                campoAno12F
+                ? campoAno12F.value
+                : 2026
+            );
+
+
+        return Number.isFinite(
+            ano
+        )
+            ? ano
+            : 2026;
+    }
+
+
+    function obterMes12F() {
+
+        if (!campoMes12F) {
+            return null;
+        }
+
+
+        const valor =
+            String(
+                campoMes12F.value
+                ?? ""
+            )
+            .trim();
+
+
+        const texto =
+            normalizarTexto12F(
+                valor
+            );
+
+
+        if (
+            !valor
+            ||
+            texto === "TODOS"
+            ||
+            texto === "TODOS OS MESES"
+            ||
+            texto === "ANO INTEIRO"
+            ||
+            valor === "0"
+        ) {
+
+            return null;
+        }
+
+
+        if (
+            mesesPorTexto12F[
+                texto
+            ]
+        ) {
+
+            return mesesPorTexto12F[
+                texto
+            ];
+        }
+
+
+        const numero =
+            Number(
+                valor.replace(
+                    /\D/g,
+                    ""
+                )
+            );
+
+
+        return (
+            numero >= 1
+            &&
+            numero <= 12
+        )
+            ? numero
+            : null;
+    }
+
+
+    function obterTextoPeriodo12F() {
+
+        const ano =
+            obterAno12F();
+
+
+        const mes =
+            obterMes12F();
+
+
+        return mes
+            ? (
+                nomesMeses12F[
+                    mes
+                ]
+                +
+                " de "
+                +
+                ano
+            )
+            : (
+                "Ano "
+                +
+                ano
+            );
+    }
+
+
+    /*
+    IDENTIFICAÇÃO DAS FEATURES
+    */
+
+    function obterCodigoFeature12F(
+        feature
+    ) {
+
+        if (!feature) {
+            return "";
+        }
+
+
+        if (
+            typeof codigoFeature
+            === "function"
+        ) {
+
+            try {
+
+                const codigo =
+                    codigoFeature(
+                        feature
+                    );
+
+
+                if (codigo) {
+
+                    return normalizarCodigo12F(
+                        codigo
+                    );
+                }
+
+            } catch (erro) {
+
+                console.warn(
+                    "Falha ao utilizar codigoFeature.",
+                    erro
+                );
+            }
+        }
+
+
+        const p =
+            feature.properties
+            || {};
+
+
+        return normalizarCodigo12F(
+            p.CODIGO_IBGE
+            ??
+            p.CODIGO_IBGE_CHAVE
+            ??
+            p.CD_MUN
+            ??
+            p.COD_MUNICIPIO
+            ??
+            p.CODIGO_MUNICIPIO
+            ??
+            p.codigo_ibge
+            ??
+            ""
+        );
+    }
+
+
+    function obterNomeFeature12F(
+        feature
+    ) {
+
+        if (!feature) {
+            return "";
+        }
+
+
+        if (
+            typeof nomeFeature
+            === "function"
+        ) {
+
+            try {
+
+                const nome =
+                    nomeFeature(
+                        feature
+                    );
+
+
+                if (nome) {
+                    return nome;
+                }
+
+            } catch (erro) {
+
+                console.warn(
+                    "Falha ao utilizar nomeFeature.",
+                    erro
+                );
+            }
+        }
+
+
+        const p =
+            feature.properties
+            || {};
+
+
+        return (
+            p.MUNICIPIO
+            ??
+            p["Município"]
+            ??
+            p.NM_MUN
+            ??
+            p.nome
+            ??
+            ""
+        );
+    }
+
+
+    /*
+    ÍNDICE MUNICIPAL
+    */
+
+    const municipiosPorCodigo12F =
+        {};
+
+
+    const municipiosPorNome12F =
+        {};
+
+
+    if (
+        typeof geoMunicipios !== "undefined"
+        &&
+        Array.isArray(
+            geoMunicipios.features
+        )
+    ) {
+
+        geoMunicipios.features.forEach(
+            function (feature) {
+
+                const codigo =
+                    obterCodigoFeature12F(
+                        feature
+                    );
+
+
+                const nome =
+                    obterNomeFeature12F(
+                        feature
+                    );
+
+
+                if (
+                    !codigo
+                    ||
+                    !nome
+                ) {
+
+                    return;
+                }
+
+
+                const municipio = {
+
+                    codigo:
+                        codigo,
+
+                    nome:
+                        nome,
+
+                    feature:
+                        feature
+                };
+
+
+                municipiosPorCodigo12F[
+                    codigo
+                ] = municipio;
+
+
+                municipiosPorNome12F[
+                    normalizarTexto12F(
+                        nome
+                    )
+                ] = municipio;
+            }
+        );
+    }
+
+
+    /*
+    ALIASES DAS MÉTRICAS
+    */
+
+    const aliases12F = {
+
+        mulheres: [
+            "MULHERES_ACOLHIDAS_QTD",
+            "NOVAS_MULHERES_ACOLHIDAS_QTD",
+            "MULHERES_ACOLHIDAS"
+        ],
+
+        visitas: [
+            "VISITAS_SOLIDARIAS_QTD",
+            "VISITAS_TOTAL_QTD",
+            "VISITAS_SOLIDARIAS",
+            "VISITAS"
+        ],
+
+        autores: [
+            "AUTORES_VISITADOS_QTD",
+            "AUTORES_VISITADOS",
+            "VISITA_AUTORES_QTD",
+            "VISITAS_AOS_AUTORES"
+        ],
+
+        atendimentos: [
+            "ATENDIMENTOS_TOTAL_QTD",
+            "ATENDIMENTOS_QTD",
+            "ATENDIMENTOS"
+        ],
+
+        mpu: [
+            "MPU_RECEBIDAS_QTD",
+            "MPU_RECEBIDAS",
+            "MEDIDAS_RECEBIDAS_QTD",
+            "MEDIDAS_PROTETIVAS_RECEBIDAS"
+        ],
+
+        descumprimentos: [
+            "DESCUMPRIMENTOS_QTD",
+            "DESCUMPRIMENTOS",
+            "DESCUMPRIMENTO_QTD"
+        ],
+
+        prisoes: [
+            "PRISOES_QTD",
+            "PRISOES",
+            "PRISAO_QTD"
+        ],
+
+        encaminhamentos: [
+            "ENCAMINHAMENTOS_QTD",
+            "ENCAMINHAMENTOS",
+            "ENCAMINHAMENTO_QTD"
+        ],
+
+        atividades: [
+            "ATIVIDADES_PREVENCAO_QTD",
+            "ATIVIDADES_PREVENTIVAS_QTD",
+            "ATIVIDADES_PREVENTIVAS",
+            "ATIVIDADES_DE_PREVENCAO"
+        ]
+
+    };
+
+
+    function obterValorRegistro12F(
+        registro,
+        aliases
+    ) {
+
+        for (
+            const alias
+            of aliases
+        ) {
+
+            if (
+                Object.prototype
+                .hasOwnProperty.call(
+                    registro,
+                    alias
+                )
+            ) {
+
+                return converterNumero12F(
+                    registro[
+                        alias
+                    ]
+                );
+            }
+
+
+            const aliasNormalizado =
+                normalizarTexto12F(
+                    alias
+                );
+
+
+            const chaveEncontrada =
+                Object.keys(
+                    registro
+                )
+                .find(
+                    function (chave) {
+
+                        return (
+                            normalizarTexto12F(
+                                chave
+                            )
+                            ===
+                            aliasNormalizado
+                        );
+                    }
+                );
+
+
+            if (chaveEncontrada) {
+
+                return converterNumero12F(
+                    registro[
+                        chaveEncontrada
+                    ]
+                );
+            }
+        }
+
+
+        return 0;
+    }
+
+
+    function obterCodigoRegistro12F(
+        registro
+    ) {
+
+        return normalizarCodigo12F(
+            registro.CODIGO_IBGE
+            ??
+            registro.CODIGO_IBGE_CHAVE
+            ??
+            registro.CD_MUN
+            ??
+            registro.COD_MUNICIPIO
+            ??
+            registro.CODIGO_MUNICIPIO
+            ??
+            registro.codigo_ibge
+            ??
+            ""
+        );
+    }
+
+
+    function obterAnoRegistro12F(
+        registro
+    ) {
+
+        return Number(
+            registro.ANO
+            ??
+            registro.ano
+            ??
+            registro.ANO_REFERENCIA
+            ??
+            0
+        );
+    }
+
+
+    function obterMesRegistro12F(
+        registro
+    ) {
+
+        return Number(
+            registro.MES
+            ??
+            registro.mes
+            ??
+            registro.MES_NUMERO
+            ??
+            registro.MES_REFERENCIA
+            ??
+            0
+        );
+    }
+
+
+    /*
+    PRODUTIVIDADE MUNICIPAL
+    */
+
+    function filtrarMunicipio12F(
+        base,
+        codigo,
+        ano,
+        mes
+    ) {
+
+        if (!Array.isArray(base)) {
+            return [];
+        }
+
+
+        return base.filter(
+            function (registro) {
+
+                return (
+                    obterCodigoRegistro12F(
+                        registro
+                    )
+                    === codigo
+                    &&
+                    (
+                        !ano
+                        ||
+                        obterAnoRegistro12F(
+                            registro
+                        )
+                        === ano
+                    )
+                    &&
+                    (
+                        !mes
+                        ||
+                        obterMesRegistro12F(
+                            registro
+                        )
+                        === mes
+                    )
+                );
+            }
+        );
+    }
+
+
+    function obterRegistrosMunicipio12F(
+        codigo
+    ) {
+
+        const ano =
+            obterAno12F();
+
+
+        const mes =
+            obterMes12F();
+
+
+        const sincronizados =
+            filtrarMunicipio12F(
+                (
+                    typeof dadosMunicipais
+                    !== "undefined"
+                )
+                ? dadosMunicipais
+                : [],
+                codigo,
+                ano,
+                mes
+            );
+
+
+        if (sincronizados.length) {
+
+            return {
+
+                origem:
+                    "Planilha sincronizada",
+
+                registros:
+                    sincronizados
+            };
+        }
+
+
+        const locais =
+            filtrarMunicipio12F(
+                window.__dadosMunicipaisLocais12F,
+                codigo,
+                ano,
+                mes
+            );
+
+
+        return {
+
+            origem:
+                locais.length
+                ? "Dados incorporados"
+                : "Sem registros",
+
+            registros:
+                locais
+        };
+    }
+
+
+    function consolidarMunicipio12F(
+        registros
+    ) {
+
+        const resultado = {
+
+            visitas:
+                0,
+
+            autores:
+                0,
+
+            mpu:
+                0,
+
+            descumprimentos:
+                0,
+
+            prisoes:
+                0,
+
+            encaminhamentos:
+                0,
+
+            atividades:
+                0
+        };
+
+
+        registros.forEach(
+            function (registro) {
+
+                resultado.visitas +=
+                    obterValorRegistro12F(
+                        registro,
+                        aliases12F.visitas
+                    );
+
+
+                resultado.autores +=
+                    obterValorRegistro12F(
+                        registro,
+                        aliases12F.autores
+                    );
+
+
+                resultado.mpu +=
+                    obterValorRegistro12F(
+                        registro,
+                        aliases12F.mpu
+                    );
+
+
+                resultado.descumprimentos +=
+                    obterValorRegistro12F(
+                        registro,
+                        aliases12F.descumprimentos
+                    );
+
+
+                resultado.prisoes +=
+                    obterValorRegistro12F(
+                        registro,
+                        aliases12F.prisoes
+                    );
+
+
+                resultado.encaminhamentos +=
+                    obterValorRegistro12F(
+                        registro,
+                        aliases12F.encaminhamentos
+                    );
+
+
+                resultado.atividades +=
+                    obterValorRegistro12F(
+                        registro,
+                        aliases12F.atividades
+                    );
+            }
+        );
+
+
+        return resultado;
+    }
+
+
+    /*
+    CRIAR CARDS
+    */
+
+    function criarCard12F(
+        rotulo,
+        valor
+    ) {
+
+        return `
+            <article
+                class="card-produtividade-municipal-12f"
+            >
+                <div
+                    class="valor-produtividade-municipal-12f"
+                >
+                    ${formatarNumero12F(valor)}
+                </div>
+
+                <div
+                    class="rotulo-produtividade-municipal-12f"
+                >
+                    ${escaparHTML12F(rotulo)}
+                </div>
+            </article>
+        `;
+    }
+
+
+    function criarGrade12F(
+        metricas
+    ) {
+
+        return (
+            criarCard12F(
+                "Visitas solidárias",
+                metricas.visitas
+            )
+            +
+            criarCard12F(
+                "Autores visitados",
+                metricas.autores
+            )
+            +
+            criarCard12F(
+                "MPU recebidas",
+                metricas.mpu
+            )
+            +
+            criarCard12F(
+                "Descumprimentos",
+                metricas.descumprimentos
+            )
+            +
+            criarCard12F(
+                "Prisões",
+                metricas.prisoes
+            )
+            +
+            criarCard12F(
+                "Encaminhamentos",
+                metricas.encaminhamentos
+            )
+            +
+            criarCard12F(
+                "Atividades preventivas",
+                metricas.atividades
+            )
+        );
+    }
+
+
+    /*
+    RENDERIZAR PAINEL ZERADO
+    */
+
+    function renderizarPainelZerado12F() {
+
+        const metricasZeradas = {
+
+            visitas:
+                0,
+
+            autores:
+                0,
+
+            mpu:
+                0,
+
+            descumprimentos:
+                0,
+
+            prisoes:
+                0,
+
+            encaminhamentos:
+                0,
+
+            atividades:
+                0
+        };
+
+
+        painelProdutividade12F.classList.add(
+            "produtividade-municipal-12f",
+            "painel-produtividade-zerado-12f"
+        );
+
+
+        painelProdutividade12F.innerHTML = `
+            <div
+                class="cabecalho-produtividade-municipal-12f"
+            >
+                <div
+                    class="bloco-titulo-produtividade-12f"
+                >
+                    <div
+                        class="sobretitulo-produtividade-12f"
+                    >
+                        Produtividade municipal
+                    </div>
+
+                    <div
+                        class="
+                            nome-municipio-produtividade-12f
+                            sem-municipio-12f
+                        "
+                    >
+                        Nenhum município selecionado
+                    </div>
+                </div>
+
+                <div
+                    class="periodo-produtividade-12f"
+                >
+                    ${escaparHTML12F(
+                        obterTextoPeriodo12F()
+                    )}
+                </div>
+            </div>
+
+            <div
+                class="grade-produtividade-municipal-12f"
+            >
+                ${criarGrade12F(
+                    metricasZeradas
+                )}
+            </div>
+
+            <div
+                class="rodape-produtividade-municipal-12f"
+            >
+                Passe o mouse sobre um município ou clique
+                para manter seus dados fixos.
+            </div>
+        `;
+    }
+
+
+    /*
+    RENDERIZAR MUNICÍPIO
+    */
+
+    function renderizarMunicipio12F(
+        codigo,
+        nome,
+        modo
+    ) {
+
+        codigo =
+            normalizarCodigo12F(
+                codigo
+            );
+
+
+        if (!codigo) {
+
+            renderizarPainelZerado12F();
+
+            return;
+        }
+
+
+        const resultadoBase =
+            obterRegistrosMunicipio12F(
+                codigo
+            );
+
+
+        const metricas =
+            consolidarMunicipio12F(
+                resultadoBase.registros
+            );
+
+
+        painelProdutividade12F.classList.add(
+            "produtividade-municipal-12f"
+        );
+
+
+        painelProdutividade12F.classList.remove(
+            "painel-produtividade-zerado-12f"
+        );
+
+
+        painelProdutividade12F.innerHTML = `
+            <div
+                class="cabecalho-produtividade-municipal-12f"
+            >
+                <div
+                    class="bloco-titulo-produtividade-12f"
+                >
+                    <div
+                        class="sobretitulo-produtividade-12f"
+                    >
+                        Produtividade municipal
+                    </div>
+
+                    <div
+                        class="nome-municipio-produtividade-12f"
+                    >
+                        ${escaparHTML12F(nome)}
+                    </div>
+                </div>
+
+                <div
+                    class="periodo-produtividade-12f"
+                >
+                    ${escaparHTML12F(
+                        obterTextoPeriodo12F()
+                    )}
+                </div>
+            </div>
+
+            <div
+                class="grade-produtividade-municipal-12f"
+            >
+                ${criarGrade12F(
+                    metricas
+                )}
+            </div>
+
+            <div
+                class="rodape-produtividade-municipal-12f"
+            >
+                ${
+                    modo === "selecionado"
+                    ? "Município selecionado"
+                    : "Visualização temporária pelo mouse"
+                }
+                •
+                Fonte: ${escaparHTML12F(
+                    resultadoBase.origem
+                )}
+            </div>
+        `;
+    }
+
+
+    /*
+    LAYERS MUNICIPAIS
+    */
+
+    function layerEhMunicipio12F(
+        layer
+    ) {
+
+        return Boolean(
+            layer
+            &&
+            layer.feature
+            &&
+            layer.feature.properties
+            &&
+            typeof layer.setStyle
+            === "function"
+            &&
+            obterCodigoFeature12F(
+                layer.feature
+            )
+        );
+    }
+
+
+    function obterLayersMunicipais12F() {
+
+        const layers =
+            [];
+
+
+        if (
+            typeof camadaMunicipios !== "undefined"
+            &&
+            camadaMunicipios
+            &&
+            typeof camadaMunicipios.eachLayer
+            === "function"
+        ) {
+
+            camadaMunicipios.eachLayer(
+                function (layer) {
+
+                    if (
+                        layerEhMunicipio12F(
+                            layer
+                        )
+                    ) {
+
+                        layers.push(
+                            layer
+                        );
+                    }
+                }
+            );
+
+
+            return layers;
+        }
+
+
+        mapa.eachLayer(
+            function (layer) {
+
+                if (
+                    layerEhMunicipio12F(
+                        layer
+                    )
+                ) {
+
+                    layers.push(
+                        layer
+                    );
+                }
+            }
+        );
+
+
+        return layers;
+    }
+
+
+    /*
+    ESTILOS DO MAPA
+    */
+
+    function memorizarEstiloOriginal12F(
+        layer
+    ) {
+
+        if (
+            layer.__estiloOriginal12F
+        ) {
+
+            return;
+        }
+
+
+        layer.__estiloOriginal12F = {
+
+            fillColor:
+                layer.options.fillColor,
+
+            fillOpacity:
+                (
+                    typeof layer.options.fillOpacity
+                    === "number"
+                )
+                ? layer.options.fillOpacity
+                : 0.94,
+
+            color:
+                layer.options.color,
+
+            weight:
+                (
+                    typeof layer.options.weight
+                    === "number"
+                )
+                ? layer.options.weight
+                : 1.2,
+
+            opacity:
+                (
+                    typeof layer.options.opacity
+                    === "number"
+                )
+                ? layer.options.opacity
+                : 1
+        };
+    }
+
+
+    function aplicarEstiloNormal12F(
+        layer
+    ) {
+
+        memorizarEstiloOriginal12F(
+            layer
+        );
+
+
+        layer.setStyle(
+            {
+
+                fillColor:
+                    layer.__estiloOriginal12F.fillColor,
+
+                fillOpacity:
+                    0.94,
+
+                color:
+                    "#FFFFFF",
+
+                weight:
+                    1.2,
+
+                opacity:
+                    1
+            }
+        );
+
+
+        const elemento =
+            layer.getElement
+            ? layer.getElement()
+            : null;
+
+
+        if (elemento) {
+
+            elemento.classList.add(
+                "municipio-base-12f"
+            );
+
+
+            elemento.classList.remove(
+                "municipio-hover-12f",
+                "municipio-selecionado-12f"
+            );
+        }
+    }
+
+
+    function aplicarEstiloHover12F(
+        layer
+    ) {
+
+        aplicarEstiloNormal12F(
+            layer
+        );
+
+
+        layer.setStyle(
+            {
+
+                fillColor:
+                    layer.__estiloOriginal12F.fillColor,
+
+                fillOpacity:
+                    0.99,
+
+                color:
+                    "#E88CBD",
+
+                weight:
+                    2.4,
+
+                opacity:
+                    1
+            }
+        );
+
+
+        const elemento =
+            layer.getElement
+            ? layer.getElement()
+            : null;
+
+
+        if (elemento) {
+
+            elemento.classList.add(
+                "municipio-hover-12f"
+            );
+        }
+
+
+        if (
+            typeof layer.bringToFront
+            === "function"
+        ) {
+
+            layer.bringToFront();
+        }
+    }
+
+
+    function aplicarEstiloSelecionado12F(
+        layer
+    ) {
+
+        aplicarEstiloNormal12F(
+            layer
+        );
+
+
+        layer.setStyle(
+            {
+
+                fillColor:
+                    "#C94C91",
+
+                fillOpacity:
+                    0.99,
+
+                color:
+                    "#7D285E",
+
+                weight:
+                    3,
+
+                opacity:
+                    1
+            }
+        );
+
+
+        const elemento =
+            layer.getElement
+            ? layer.getElement()
+            : null;
+
+
+        if (elemento) {
+
+            elemento.classList.add(
+                "municipio-selecionado-12f"
+            );
+        }
+
+
+        if (
+            typeof layer.bringToFront
+            === "function"
+        ) {
+
+            layer.bringToFront();
+        }
+    }
+
+
+    function atualizarEstilosMapa12F() {
+
+        obterLayersMunicipais12F()
+        .forEach(
+            function (layer) {
+
+                const codigo =
+                    obterCodigoFeature12F(
+                        layer.feature
+                    );
+
+
+                if (
+                    estado12F.codigoSelecionado
+                    &&
+                    codigo
+                    ===
+                    estado12F.codigoSelecionado
+                ) {
+
+                    aplicarEstiloSelecionado12F(
+                        layer
+                    );
+
+                    return;
+                }
+
+
+                if (
+                    !estado12F.codigoSelecionado
+                    &&
+                    estado12F.codigoHover
+                    &&
+                    codigo
+                    ===
+                    estado12F.codigoHover
+                ) {
+
+                    aplicarEstiloHover12F(
+                        layer
+                    );
+
+                    return;
+                }
+
+
+                aplicarEstiloNormal12F(
+                    layer
+                );
+            }
+        );
+    }
+
+
+    /*
+    CARD TERRITORIAL — OCULTAR BLOCOS REPETIDOS
+    */
+
+    function ocultarResumosMunicipais12F() {
+
+        if (!painelMunicipio12F) {
+            return;
+        }
+
+
+        painelMunicipio12F.classList.add(
+            "municipio-apenas-estrutura-12f"
+        );
+
+
+        const textos = [
+
+            "MULHERES ACOLHIDAS",
+            "ATENDIMENTOS",
+            "VISITAS SOLIDÁRIAS",
+            "MPU RECEBIDAS"
+
+        ];
+
+
+        textos.forEach(
+            function (textoProcurado) {
+
+                const normalizado =
+                    normalizarTexto12F(
+                        textoProcurado
+                    );
+
+
+                const rotulo =
+                    Array.from(
+                        painelMunicipio12F
+                        .querySelectorAll(
+                            "*"
+                        )
+                    )
+                    .find(
+                        function (elemento) {
+
+                            return (
+                                elemento.children.length
+                                === 0
+                                &&
+                                normalizarTexto12F(
+                                    elemento.textContent
+                                )
+                                === normalizado
+                            );
+                        }
+                    );
+
+
+                if (!rotulo) {
+                    return;
+                }
+
+
+                let card =
+                    rotulo.parentElement;
+
+
+                for (
+                    let nivel = 0;
+                    nivel < 6;
+                    nivel += 1
+                ) {
+
+                    if (
+                        !card
+                        ||
+                        card
+                        === painelMunicipio12F
+                    ) {
+
+                        break;
+                    }
+
+
+                    const possuiNumero =
+                        Array.from(
+                            card.querySelectorAll(
+                                "*"
+                            )
+                        )
+                        .some(
+                            function (elemento) {
+
+                                return (
+                                    elemento.children.length
+                                    === 0
+                                    &&
+                                    /^[\d.\s]+$/.test(
+                                        elemento
+                                        .textContent
+                                        .trim()
+                                    )
+                                );
+                            }
+                        );
+
+
+                    if (possuiNumero) {
+
+                        card.classList.add(
+                            "resumo-municipal-oculto-12f"
+                        );
+
+                        break;
+                    }
+
+
+                    card =
+                        card.parentElement;
+                }
+            }
+        );
+    }
+
+
+    /*
+    CARDS FIXOS DA ESQUERDA
+    */
+
+    function obterTotaisEstruturais12F() {
+
+        let totalMunicipios =
+            142;
+
+
+        let totalCR =
+            15;
+
+
+        let totalPatrulhas =
+            87;
+
+
+        let totalViaturas =
+            69;
+
+
+        if (
+            typeof geoMunicipios !== "undefined"
+            &&
+            Array.isArray(
+                geoMunicipios.features
+            )
+        ) {
+
+            totalMunicipios =
+                geoMunicipios.features.length
+                || 142;
+
+
+            const comandos =
+                new Set();
+
+
+            let patrulhasCalculadas =
+                0;
+
+
+            let viaturasCalculadas =
+                0;
+
+
+            geoMunicipios.features.forEach(
+                function (feature) {
+
+                    const p =
+                        feature.properties
+                        || {};
+
+
+                    let cr =
+                        "";
+
+
+                    if (
+                        typeof crFeature
+                        === "function"
+                    ) {
+
+                        try {
+
+                            cr =
+                                crFeature(
+                                    feature
+                                );
+
+                        } catch (erro) {
+
+                            cr =
+                                "";
+                        }
+                    }
+
+
+                    cr =
+                        cr
+                        ||
+                        p.CR_OFICIAL
+                        ||
+                        p.CR
+                        ||
+                        p.COMANDO_REGIONAL
+                        ||
+                        "";
+
+
+                    if (cr) {
+
+                        comandos.add(
+                            normalizarTexto12F(
+                                cr
+                            )
+                        );
+                    }
+
+
+                    const ehSede =
+                        p.EH_SEDE_NUCLEO
+                        === true
+                        ||
+                        String(
+                            p.EH_SEDE_NUCLEO
+                            ?? ""
+                        )
+                        .toUpperCase()
+                        === "TRUE"
+                        ||
+                        normalizarTexto12F(
+                            p.PATRULHA_ATIVA
+                            ?? ""
+                        )
+                        === "SIM";
+
+
+                    if (ehSede) {
+
+                        patrulhasCalculadas +=
+                            1;
+                    }
+
+
+                    viaturasCalculadas +=
+                        converterNumero12F(
+                            p.TOTAL_VIATURAS
+                            ??
+                            0
+                        );
+                }
+            );
+
+
+            if (comandos.size) {
+
+                totalCR =
+                    comandos.size;
+            }
+
+
+            if (patrulhasCalculadas) {
+
+                totalPatrulhas =
+                    patrulhasCalculadas;
+            }
+
+
+            if (viaturasCalculadas) {
+
+                totalViaturas =
+                    viaturasCalculadas;
+            }
+        }
+
+
+        return {
+
+            comandos:
+                totalCR,
+
+            municipios:
+                totalMunicipios,
+
+            patrulhas:
+                totalPatrulhas,
+
+            viaturas:
+                totalViaturas
+        };
+    }
+
+
+    function filtrarEstado12F(
+        base
+    ) {
+
+        if (!Array.isArray(base)) {
+            return [];
+        }
+
+
+        const ano =
+            obterAno12F();
+
+
+        const mes =
+            obterMes12F();
+
+
+        return base.filter(
+            function (registro) {
+
+                return (
+                    (
+                        !ano
+                        ||
+                        obterAnoRegistro12F(
+                            registro
+                        )
+                        === ano
+                    )
+                    &&
+                    (
+                        !mes
+                        ||
+                        obterMesRegistro12F(
+                            registro
+                        )
+                        === mes
+                    )
+                );
+            }
+        );
+    }
+
+
+    function consolidarEstado12F(
+        registros
+    ) {
+
+        const resultado = {
+
+            mulheres:
+                0,
+
+            visitas:
+                0,
+
+            autores:
+                0,
+
+            atendimentos:
+                0
+        };
+
+
+        registros.forEach(
+            function (registro) {
+
+                resultado.mulheres +=
+                    obterValorRegistro12F(
+                        registro,
+                        aliases12F.mulheres
+                    );
+
+
+                resultado.visitas +=
+                    obterValorRegistro12F(
+                        registro,
+                        aliases12F.visitas
+                    );
+
+
+                resultado.autores +=
+                    obterValorRegistro12F(
+                        registro,
+                        aliases12F.autores
+                    );
+
+
+                resultado.atendimentos +=
+                    obterValorRegistro12F(
+                        registro,
+                        aliases12F.atendimentos
+                    );
+            }
+        );
+
+
+        if (
+            resultado.atendimentos
+            === 0
+        ) {
+
+            resultado.atendimentos =
+                resultado.visitas
+                +
+                resultado.autores;
+        }
+
+
+        return resultado;
+    }
+
+
+    function localizarElementoFolha12F(
+        escopo,
+        texto
+    ) {
+
+        if (!escopo) {
+            return null;
+        }
+
+
+        const textoNormalizado =
+            normalizarTexto12F(
+                texto
+            );
+
+
+        return Array.from(
+            escopo.querySelectorAll(
+                "*"
+            )
+        )
+        .find(
+            function (elemento) {
+
+                return (
+                    elemento.children.length
+                    === 0
+                    &&
+                    normalizarTexto12F(
+                        elemento.textContent
+                    )
+                    === textoNormalizado
+                );
+            }
+        )
+        || null;
+    }
+
+
+    function localizarNumeroCard12F(
+        card
+    ) {
+
+        if (!card) {
+            return null;
+        }
+
+
+        const preferenciais = [
+
+            ".valor-card",
+            ".numero-card",
+            ".card-numero",
+            ".indicador-valor",
+            ".indicador-numero",
+            ".valor",
+            ".numero",
+            "[class*='valor']",
+            "[class*='numero']",
+            "strong",
+            "b",
+            "h2",
+            "h3",
+            "h4"
+
+        ];
+
+
+        for (
+            const seletor
+            of preferenciais
+        ) {
+
+            const numero =
+                Array.from(
+                    card.querySelectorAll(
+                        seletor
+                    )
+                )
+                .find(
+                    function (elemento) {
+
+                        return (
+                            elemento.children.length
+                            === 0
+                            &&
+                            /^[\d.\s]+$/.test(
+                                elemento
+                                .textContent
+                                .trim()
+                            )
+                        );
+                    }
+                );
+
+
+            if (numero) {
+                return numero;
+            }
+        }
+
+
+        return Array.from(
+            card.querySelectorAll(
+                "*"
+            )
+        )
+        .find(
+            function (elemento) {
+
+                return (
+                    elemento.children.length
+                    === 0
+                    &&
+                    /^[\d.\s]+$/.test(
+                        elemento
+                        .textContent
+                        .trim()
+                    )
+                );
+            }
+        )
+        || null;
+    }
+
+
+    function atualizarCardFixo12F(
+        rotuloTexto,
+        valor
+    ) {
+
+        if (!colunaCards12F) {
+            return;
+        }
+
+
+        const rotulo =
+            localizarElementoFolha12F(
+                colunaCards12F,
+                rotuloTexto
+            );
+
+
+        if (!rotulo) {
+            return;
+        }
+
+
+        let card =
+            rotulo.parentElement;
+
+
+        for (
+            let nivel = 0;
+            nivel < 7;
+            nivel += 1
+        ) {
+
+            if (!card) {
+                return;
+            }
+
+
+            const numero =
+                localizarNumeroCard12F(
+                    card
+                );
+
+
+            if (numero) {
+
+                const texto =
+                    formatarNumero12F(
+                        valor
+                    );
+
+
+                if (
+                    numero.textContent.trim()
+                    !== texto
+                ) {
+
+                    numero.textContent =
+                        texto;
+                }
+
+
+                return;
+            }
+
+
+            card =
+                card.parentElement;
+        }
+    }
+
+
+    function atualizarCardsGerais12F() {
+
+        if (
+            estado12F.restaurandoCards
+        ) {
+
+            return;
+        }
+
+
+        estado12F.restaurandoCards =
+            true;
+
+
+        try {
+
+            const estrutura =
+                obterTotaisEstruturais12F();
+
+
+            atualizarCardFixo12F(
+                "COMANDOS REGIONAIS",
+                estrutura.comandos
+            );
+
+
+            atualizarCardFixo12F(
+                "MUNICÍPIOS",
+                estrutura.municipios
+            );
+
+
+            atualizarCardFixo12F(
+                "PATRULHAS IMPLANTADAS",
+                estrutura.patrulhas
+            );
+
+
+            atualizarCardFixo12F(
+                "VIATURAS",
+                estrutura.viaturas
+            );
+
+
+            let registros =
+                filtrarEstado12F(
+                    (
+                        typeof dadosEstado
+                        !== "undefined"
+                    )
+                    ? dadosEstado
+                    : []
+                );
+
+
+            if (!registros.length) {
+
+                registros =
+                    filtrarEstado12F(
+                        window.__dadosEstadoLocais12F
+                    );
+            }
+
+
+            if (registros.length) {
+
+                const totais =
+                    consolidarEstado12F(
+                        registros
+                    );
+
+
+                atualizarCardFixo12F(
+                    "MULHERES ACOLHIDAS",
+                    totais.mulheres
+                );
+
+
+                atualizarCardFixo12F(
+                    "ATENDIMENTOS",
+                    totais.atendimentos
+                );
+            }
+
+        } finally {
+
+            estado12F.restaurandoCards =
+                false;
+        }
+    }
+
+
+    /*
+    SELEÇÃO GLOBAL
+    */
+
+    function definirCodigoGlobal12F(
+        codigo
+    ) {
+
+        try {
+
+            if (
+                typeof codigoMunicipioSelecionado
+                !== "undefined"
+            ) {
+
+                codigoMunicipioSelecionado =
+                    codigo
+                    || null;
+            }
+
+        } catch (erro) {
+
+            console.warn(
+                "Não foi possível atualizar a seleção global.",
+                erro
+            );
+        }
+    }
+
+
+    /*
+    FECHAR ELEMENTOS FLUTUANTES
+    */
+
+    function fecharElementosMapa12F() {
+
+        try {
+
+            mapa.closeTooltip();
+
+        } catch (erro) {
+
+            /*
+            Nenhum tooltip aberto.
+            */
+        }
+
+
+        try {
+
+            mapa.closePopup();
+
+        } catch (erro) {
+
+            /*
+            Nenhum popup aberto.
+            */
+        }
+
+
+        if (
+            typeof fecharTooltip
+            === "function"
+        ) {
+
+            try {
+
+                fecharTooltip();
+
+            } catch (erro) {
+
+                console.warn(
+                    erro
+                );
+            }
+        }
+    }
+
+
+    /*
+    RETORNAR AO ESTADO
+    */
+
+    function retornarAoEstado12F() {
+
+        if (
+            typeof window.enquadrarEstadoPainel
+            === "function"
+        ) {
+
+            window.enquadrarEstadoPainel(
+                false
+            );
+
+            return;
+        }
+
+
+        if (
+            typeof limitesGerais
+            !== "undefined"
+        ) {
+
+            mapa.fitBounds(
+                limitesGerais,
+                {
+
+                    paddingTopLeft:
+                        L.point(
+                            55,
+                            55
+                        ),
+
+                    paddingBottomRight:
+                        L.point(
+                            55,
+                            72
+                        ),
+
+                    animate:
+                        false
+                }
+            );
+        }
+    }
+
+
+    /*
+    LIMPAR A SELEÇÃO COMPLETA
+    */
+
+    function limparSelecao12F(
+        retornarEstado = true
+    ) {
+
+        estado12F.codigoSelecionado =
+            "";
+
+
+        estado12F.nomeSelecionado =
+            "";
+
+
+        estado12F.codigoHover =
+            "";
+
+
+        estado12F.nomeHover =
+            "";
+
+
+        definirCodigoGlobal12F(
+            null
+        );
+
+
+        try {
+
+            if (
+                typeof camadaSelecionada
+                !== "undefined"
+            ) {
+
+                camadaSelecionada =
+                    null;
+            }
+
+        } catch (erro) {
+
+            /*
+            Variável não disponível.
+            */
+        }
+
+
+        if (campoMunicipio12F) {
+
+            campoMunicipio12F.value =
+                "";
+        }
+
+
+        fecharElementosMapa12F();
+
+
+        atualizarEstilosMapa12F();
+
+
+        renderizarPainelZerado12F();
+
+
+        atualizarCardsGerais12F();
+
+
+        if (
+            typeof painelVazio
+            === "function"
+        ) {
+
+            try {
+
+                painelVazio();
+
+                ocultarResumosMunicipais12F();
+
+            } catch (erro) {
+
+                console.warn(
+                    erro
+                );
+            }
+        }
+
+
+        if (retornarEstado) {
+
+            retornarAoEstado12F();
+        }
+    }
+
+
+    /*
+    HOVER
+    */
+
+    function ativarHover12F(
+        layer
+    ) {
+
+        /*
+        Enquanto houver seleção fixa, o hover não altera
+        o painel nem o destaque.
+        */
+
+        if (
+            estado12F.codigoSelecionado
+        ) {
+
+            return;
+        }
+
+
+        const codigo =
+            obterCodigoFeature12F(
+                layer.feature
+            );
+
+
+        const nome =
+            obterNomeFeature12F(
+                layer.feature
+            );
+
+
+        estado12F.codigoHover =
+            codigo;
+
+
+        estado12F.nomeHover =
+            nome;
+
+
+        atualizarEstilosMapa12F();
+
+
+        renderizarMunicipio12F(
+            codigo,
+            nome,
+            "hover"
+        );
+    }
+
+
+    function encerrarHover12F(
+        layer,
+        evento
+    ) {
+
+        if (
+            estado12F.codigoSelecionado
+        ) {
+
+            return;
+        }
+
+
+        /*
+        Ao mover diretamente de um município para outro,
+        não renderiza o painel zerado entre os dois.
+        */
+
+        const relacionado =
+            evento
+            &&
+            evento.originalEvent
+            &&
+            evento.originalEvent.relatedTarget;
+
+
+        if (
+            relacionado
+            &&
+            relacionado.closest
+            &&
+            relacionado.closest(
+                "path.municipio-base-12f"
+            )
+        ) {
+
+            return;
+        }
+
+
+        const codigo =
+            obterCodigoFeature12F(
+                layer.feature
+            );
+
+
+        if (
+            estado12F.codigoHover
+            !== codigo
+        ) {
+
+            return;
+        }
+
+
+        estado12F.codigoHover =
+            "";
+
+
+        estado12F.nomeHover =
+            "";
+
+
+        atualizarEstilosMapa12F();
+
+
+        renderizarPainelZerado12F();
+    }
+
+
+    /*
+    CLIQUE EM MUNICÍPIO
+    */
+
+    function tratarCliqueMunicipio12F(
+        layer,
+        evento
+    ) {
+
+        estado12F.ignorarProximoCliqueMapa =
+            true;
+
+
+        if (
+            evento
+            &&
+            evento.originalEvent
+        ) {
+
+            try {
+
+                L.DomEvent.stopPropagation(
+                    evento.originalEvent
+                );
+
+            } catch (erro) {
+
+                /*
+                Propagação já interrompida.
+                */
+            }
+        }
+
+
+        /*
+        Se já houver qualquer município selecionado,
+        qualquer novo clique municipal limpa tudo.
+
+        Isso vale para:
+        - o mesmo município;
+        - outro município.
+        */
+
+        if (
+            estado12F.codigoSelecionado
+        ) {
+
+            limparSelecao12F(
+                true
+            );
+
+
+            queueMicrotask(
+                function () {
+
+                    estado12F.ignorarProximoCliqueMapa =
+                        false;
+                }
+            );
+
+
+            return;
+        }
+
+
+        const codigo =
+            obterCodigoFeature12F(
+                layer.feature
+            );
+
+
+        const nome =
+            obterNomeFeature12F(
+                layer.feature
+            );
+
+
+        estado12F.codigoSelecionado =
+            codigo;
+
+
+        estado12F.nomeSelecionado =
+            nome;
+
+
+        estado12F.codigoHover =
+            "";
+
+
+        estado12F.nomeHover =
+            "";
+
+
+        definirCodigoGlobal12F(
+            codigo
+        );
+
+
+        atualizarEstilosMapa12F();
+
+
+        renderizarMunicipio12F(
+            codigo,
+            nome,
+            "selecionado"
+        );
+
+
+        atualizarCardsGerais12F();
+
+
+        ocultarResumosMunicipais12F();
+
+
+        queueMicrotask(
+            function () {
+
+                estado12F.ignorarProximoCliqueMapa =
+                    false;
+            }
+        );
+    }
+
+
+    /*
+    INSTALAR EVENTOS NOS POLÍGONOS
+    */
+
+    function instalarEventosMunicipais12F() {
+
+        obterLayersMunicipais12F()
+        .forEach(
+            function (layer) {
+
+                memorizarEstiloOriginal12F(
+                    layer
+                );
+
+
+                aplicarEstiloNormal12F(
+                    layer
+                );
+
+
+                if (
+                    layer.__eventosMunicipais12F
+                ) {
+
+                    return;
+                }
+
+
+                layer.__eventosMunicipais12F =
+                    true;
+
+
+                layer.on(
+                    "mouseover",
+                    function (evento) {
+
+                        ativarHover12F(
+                            layer,
+                            evento
+                        );
+                    }
+                );
+
+
+                layer.on(
+                    "mouseout",
+                    function (evento) {
+
+                        encerrarHover12F(
+                            layer,
+                            evento
+                        );
+                    }
+                );
+
+
+                layer.on(
+                    "click",
+                    function (evento) {
+
+                        tratarCliqueMunicipio12F(
+                            layer,
+                            evento
+                        );
+                    }
+                );
+            }
+        );
+
+
+        atualizarEstilosMapa12F();
+    }
+
+
+    /*
+    CLIQUE NO FUNDO DO MAPA
+
+    Se o clique não foi originado por um município,
+    limpa a seleção e retorna ao Estado.
+    */
+
+    mapa.on(
+        "click",
+        function () {
+
+            if (
+                estado12F.ignorarProximoCliqueMapa
+            ) {
+
+                estado12F.ignorarProximoCliqueMapa =
+                    false;
+
+                return;
+            }
+
+
+            limparSelecao12F(
+                true
+            );
+        }
+    );
+
+
+    /*
+    CLIQUE FORA DO MAPA
+    */
+
+    document.addEventListener(
+        "pointerdown",
+        function (evento) {
+
+            if (
+                elementoMapa12F.contains(
+                    evento.target
+                )
+            ) {
+
+                return;
+            }
+
+
+            /*
+            A pesquisa municipal precisa continuar utilizável.
+            */
+
+            if (
+                evento.target.closest(
+                    "#filtro-municipio, "
+                    + ".lista-sugestoes-municipio, "
+                    + ".item-sugestao-municipio, "
+                    + ".botao-buscar-municipio"
+                )
+            ) {
+
+                return;
+            }
+
+
+            limparSelecao12F(
+                true
+            );
+
+        },
+        true
+    );
+
+
+    /*
+    PESQUISA MUNICIPAL
+
+    A pesquisa equivale à seleção fixa.
+    */
+
+    function selecionarPeloCampo12F() {
+
+        if (!campoMunicipio12F) {
+            return;
+        }
+
+
+        const nomeNormalizado =
+            normalizarTexto12F(
+                campoMunicipio12F.value
+            );
+
+
+        const municipio =
+            municipiosPorNome12F[
+                nomeNormalizado
+            ];
+
+
+        if (!municipio) {
+            return;
+        }
+
+
+        /*
+        Se já houver seleção, nova pesquisa limpa.
+        */
+
+        if (
+            estado12F.codigoSelecionado
+        ) {
+
+            limparSelecao12F(
+                true
+            );
+
+            return;
+        }
+
+
+        estado12F.codigoSelecionado =
+            municipio.codigo;
+
+
+        estado12F.nomeSelecionado =
+            municipio.nome;
+
+
+        estado12F.codigoHover =
+            "";
+
+
+        estado12F.nomeHover =
+            "";
+
+
+        definirCodigoGlobal12F(
+            municipio.codigo
+        );
+
+
+        atualizarEstilosMapa12F();
+
+
+        renderizarMunicipio12F(
+            municipio.codigo,
+            municipio.nome,
+            "selecionado"
+        );
+
+
+        atualizarCardsGerais12F();
+    }
+
+
+    if (
+        campoMunicipio12F
+    ) {
+
+        campoMunicipio12F.addEventListener(
+            "change",
+            selecionarPeloCampo12F
+        );
+    }
+
+
+    document.addEventListener(
+        "click",
+        function (evento) {
+
+            if (
+                evento.target.closest(
+                    ".lista-sugestoes-municipio, "
+                    + ".item-sugestao-municipio, "
+                    + ".botao-buscar-municipio"
+                )
+            ) {
+
+                queueMicrotask(
+                    selecionarPeloCampo12F
+                );
+            }
+
+        },
+        true
+    );
+
+
+    /*
+    ALTERAÇÃO DE ANO OU MÊS
+    */
+
+    function atualizarPeriodo12F() {
+
+        atualizarCardsGerais12F();
+
+
+        if (
+            estado12F.codigoSelecionado
+        ) {
+
+            renderizarMunicipio12F(
+                estado12F.codigoSelecionado,
+                estado12F.nomeSelecionado,
+                "selecionado"
+            );
+
+            return;
+        }
+
+
+        if (
+            estado12F.codigoHover
+        ) {
+
+            renderizarMunicipio12F(
+                estado12F.codigoHover,
+                estado12F.nomeHover,
+                "hover"
+            );
+
+            return;
+        }
+
+
+        renderizarPainelZerado12F();
+    }
+
+
+    if (campoAno12F) {
+
+        campoAno12F.addEventListener(
+            "change",
+            atualizarPeriodo12F
+        );
+    }
+
+
+    if (campoMes12F) {
+
+        campoMes12F.addEventListener(
+            "change",
+            atualizarPeriodo12F
+        );
+    }
+
+
+    /*
+    BOTÃO LIMPAR
+    */
+
+    if (botaoLimpar12F) {
+
+        botaoLimpar12F.addEventListener(
+            "click",
+            function () {
+
+                queueMicrotask(
+                    function () {
+
+                        limparSelecao12F(
+                            true
+                        );
+                    }
+                );
+            }
+        );
+    }
+
+
+    /*
+    OBSERVAR O CARD TERRITORIAL
+
+    Os quatro blocos repetidos permanecem ocultos.
+    */
+
+    if (painelMunicipio12F) {
+
+        const observadorMunicipio12F =
+            new MutationObserver(
+                function () {
+
+                    ocultarResumosMunicipais12F();
+                }
+            );
+
+
+        observadorMunicipio12F.observe(
+            painelMunicipio12F,
+            {
+
+                childList:
+                    true,
+
+                subtree:
+                    true
+            }
+        );
+    }
+
+
+    /*
+    OBSERVAR CARDS GERAIS
+
+    Se uma rotina original tentar mostrar valores municipais,
+    os totais gerais são restaurados.
+    */
+
+    if (colunaCards12F) {
+
+        const observadorCards12F =
+            new MutationObserver(
+                function () {
+
+                    if (
+                        estado12F.restaurandoCards
+                    ) {
+
+                        return;
+                    }
+
+
+                    atualizarCardsGerais12F();
+                }
+            );
+
+
+        observadorCards12F.observe(
+            colunaCards12F,
+            {
+
+                childList:
+                    true,
+
+                characterData:
+                    true,
+
+                subtree:
+                    true
+            }
+        );
+    }
+
+
+    /*
+    ATUALIZAÇÃO APÓS SINCRONIZAÇÃO
+    */
+
+    const statusSincronizacao12F =
+        document.querySelector(
+            ".faixa-atualizacao"
+        );
+
+
+    if (statusSincronizacao12F) {
+
+        const observadorSincronizacao12F =
+            new MutationObserver(
+                function () {
+
+                    atualizarPeriodo12F();
+                }
+            );
+
+
+        observadorSincronizacao12F.observe(
+            statusSincronizacao12F,
+            {
+
+                childList:
+                    true,
+
+                characterData:
+                    true,
+
+                subtree:
+                    true,
+
+                attributes:
+                    true
+            }
+        );
+    }
+
+
+    /*
+    REAPLICAR ESTILOS APÓS ZOOM OU MOVIMENTO
+    */
+
+    mapa.on(
+        "zoomend",
+        function () {
+
+            instalarEventosMunicipais12F();
+        }
+    );
+
+
+    mapa.on(
+        "moveend",
+        function () {
+
+            instalarEventosMunicipais12F();
+        }
+    );
+
+
+    /*
+    FUNÇÕES GLOBAIS
+    */
+
+    window.limparSelecaoMunicipalPainel =
+        function () {
+
+            limparSelecao12F(
+                true
+            );
+        };
+
+
+    window.atualizarCardsGeraisPainel =
+        atualizarCardsGerais12F;
+
+
+    window.atualizarProdutividadeMunicipalPainel =
+        atualizarPeriodo12F;
+
+
+    /*
+    INICIALIZAÇÃO
+    */
+
+    ocultarResumosMunicipais12F();
+
+    renderizarPainelZerado12F();
+
+    atualizarCardsGerais12F();
+
+
+    [
+        0,
+        180,
+        550,
+        1050
+    ].forEach(
+        function (tempo) {
+
+            setTimeout(
+                function () {
+
+                    instalarEventosMunicipais12F();
+
+                    ocultarResumosMunicipais12F();
+
+                    atualizarCardsGerais12F();
+
+                },
+                tempo
             );
         }
     );
